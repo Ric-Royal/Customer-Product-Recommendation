@@ -1,0 +1,29 @@
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Spark / large export directories
+recommendations.csv-*/
+
+
